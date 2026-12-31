@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - NumCross: Cross Math</title>
+    <style>
+        :root {
+            --primary: #1D6FEB;
+            --primary-dark: #1046B2;
+            --bg: #F3F6FB;
+            --surface: #FFFFFF;
+            --text-main: #0F172A;
+            --text-muted: #475569;
+            --border: #DCE4F0;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #66A6FF;
+                --bg: #0F1522;
+                --surface: #192234;
+                --text-main: #EAF0FA;
+                --text-muted: #AAB8CC;
+                --border: #2A364E;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.65;
+            padding: 32px 16px;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: var(--surface);
+            border-radius: 20px;
+            padding: 40px 32px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+            border: 1px solid var(--border);
+        }
+
+        .header {
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        .header h1 {
+            font-size: 30px;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            color: var(--text-main);
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 18px;
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+
+        p, li {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .highlight-box {
+            background: rgba(29, 111, 235, 0.08);
+            border-left: 4px solid var(--primary);
+            padding: 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            color: var(--text-main);
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 13px;
+            color: var(--text-muted);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Privacy Policy</h1>
+            <p><strong>App:</strong> NumCross: Cross Math (<code>com.brainburststudio.numcross</code>)</p>
+            <p><strong>Developer:</strong> Brain Burst Studio</p>
+            <p><strong>Effective Date:</strong> December 31, 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> December 31, 2026</p>
+        </div>
+
+        <div class="highlight-box">
+            <p><strong>Summary:</strong> NumCross is an offline-first crossword math puzzle game developed by Brain Burst Studio. We do not require an account and do not directly collect, sell, or share your personal identity information (such as your name, email, phone number, or contacts). Optional third-party Google services are used solely for user-initiated rewarded hint ads (when enabled), consent management, and optional in-app purchases.</p>
+        </div>
+
+        <h2>1. Information We Collect and Receive</h2>
+        <p>NumCross does not require account registration, login, or cloud profiles. There is no multiplayer chat, public leaderboard, or user-generated content upload.</p>
+
+        <h3>A. Information Stored Locally on Your Device</h3>
+        <ul>
+            <li><strong>Gameplay &amp; Progress (Room Database):</strong> Unfinished puzzle sessions, tile placements, timers, hints used, mistakes, completed puzzle history, personal best times, Daily Challenge streaks, Endless Mode progress, and achievements.</li>
+            <li><strong>Preferences (Jetpack DataStore):</strong> Your chosen display and gameplay settings (dark mode, large numbers, sound effects, vibrations, reduce motion), earned bonus hint credits, and supporter badge status.</li>
+            <li><strong>Optional Local Analytics (Opt-In Only):</strong> If you explicitly enable <em>Local analytics</em> in Settings, the app keeps simple anonymous event counts strictly on your device (with no device identifiers and no network upload). Disabling it or tapping <em>Clear local stats</em> erases those counts immediately.</li>
+        </ul>
+        <p>Cloud backup and automatic device-to-device data transfer are disabled in the app manifest (<code>allowBackup="false"</code>). Local data remains solely on your device.</p>
+
+        <h3>B. Information Processed by Third-Party Services</h3>
+        <p>NumCross integrates the following official Google SDKs. The app does not include Firebase Analytics, Crashlytics, or third-party social/tracking SDKs.</p>
+        <ul>
+            <li><strong>Google Mobile Ads (Optional Rewarded Ads):</strong> NumCross has <strong>no banner ads</strong> and <strong>no forced interstitial ads</strong>. When live ad units are enabled and you voluntarily choose to watch a rewarded video ad to earn a bonus hint, Google Mobile Ads may collect device identifiers (such as the Android Advertising ID / GAID), IP address, approximate location inferred from IP, ad interaction data, and diagnostic information to serve and measure ads in compliance with Google Play policies. For details, see <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's Advertising Privacy Policy</a>.</li>
+            <li><strong>Google User Messaging Platform (UMP):</strong> Used to gather and respect regional privacy and ad consent choices before requesting optional rewarded ads. You can review your choices anytime via <em>Settings &gt; Ad privacy choices</em> in the app.</li>
+            <li><strong>Google Play Billing (Optional In-App Purchase):</strong> Used if an optional one-time cosmetic supporter badge (<code>crossmath_supporter</code>) is offered and enabled. All payments are processed directly by Google Play; Brain Burst Studio never receives or stores your credit card or banking information. In builds where a server verification endpoint is configured, the app transmits the package name, product ID, and Google Play purchase token over HTTPS strictly to verify purchase validity.</li>
+        </ul>
+
+        <h2>2. How We Use Information</h2>
+        <ul>
+            <li>To generate, save, resume, and validate your crossword math puzzles offline.</li>
+            <li>To display your on-device statistics, streaks, personal bests, and achievements.</li>
+            <li>To honor your accessibility and gameplay settings (dark mode, large numbers, sound, haptics, reduce motion).</li>
+            <li>To deliver optional user-requested rewarded hints and verify optional cosmetic supporter purchases when enabled.</li>
+        </ul>
+
+        <h2>3. Data Sharing and Third-Party Disclosure</h2>
+        <p>We do <strong>not</strong> sell, rent, or trade your personal information to third parties. Data processed by Google Mobile Ads, UMP, or Google Play Billing is handled under Google's own privacy terms (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>) solely to provide the requested functionality.</p>
+
+        <h2>4. Data Retention and Deletion</h2>
+        <p>Your puzzle saves, results, achievements, and preferences stay on your device until you clear the app's storage or uninstall NumCross. Optional local analytics counters can be erased anytime inside <em>Settings &gt; Clear local stats</em>. Because we do not operate user accounts on private servers, uninstalling the app removes your local game data.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>NumCross does not knowingly collect personally identifiable information from children under the age of 13 (or under the applicable age of digital consent in your jurisdiction). If you believe a child has provided personal information to us, please contact us so we can address it promptly.</p>
+
+        <h2>6. Security</h2>
+        <p>All external network communication initiated by integrated Google SDKs and any configured HTTPS purchase-verification endpoint is encrypted in transit using HTTPS/TLS. Cleartext HTTP traffic is disabled in the app configuration (<code>usesCleartextTraffic="false"</code>).</p>
+
+        <h2>7. Your Privacy Rights (GDPR &amp; CCPA/CPRA)</h2>
+        <p>Depending on your region, you may have rights to access, delete, restrict, or opt out of certain data processing:</p>
+        <ul>
+            <li><strong>Manage Ad Consent:</strong> Use <em>Settings &gt; Ad privacy choices</em> inside NumCross whenever available for your region.</li>
+            <li><strong>Reset or Delete Advertising ID:</strong> On Android, go to <em>Settings &gt; Google &gt; Ads</em> to reset or delete your Advertising ID or opt out of personalized ads.</li>
+            <li><strong>Local Data Control:</strong> Toggle off or clear local analytics in Settings, or clear app storage / uninstall the app to remove all locally stored game data.</li>
+        </ul>
+
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect app updates, SDK changes, or legal requirements. Updates will be posted on this page with a revised "Last Updated" date.</p>
+
+        <h2>9. Contact Us</h2>
+        <p>If you have any questions, feedback, or privacy requests regarding NumCross, please contact:</p>
+        <p>
+            <strong>Brain Burst Studio</strong><br>
+            <strong>Email:</strong> <a href="mailto:deepanchakaravarthij@gmail.com">deepanchakaravarthij@gmail.com</a>
+        </p>
+
+        <div class="footer">
+            &copy; 2026 Brain Burst Studio &middot; NumCross: Cross Math. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
